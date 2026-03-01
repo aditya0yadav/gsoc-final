@@ -119,7 +119,7 @@ class GreeterServiceStub:
 | PR Number | Title | Status | Description |
 |-----------|-------|--------|-------------|
 | [#51](https://github.com/apache/dubbo-python/pull/51)  | JSON Serializer Implementation | Ready to Merge | Complete JSON serialization with multi-layer strategy |
-| [#51](https://github.com/apache/dubbo-python/pull/51) | Protobuf Serializer Implementation | Under Review | Full Protobuf support for RPC communication |
+| [#52](https://github.com/apache/dubbo-python/pull/51) | Protobuf Serializer Implementation | Under Review | Full Protobuf support for RPC communication |
 
 ### Additional Contributions
 - Documentation improvements for better developer experience
